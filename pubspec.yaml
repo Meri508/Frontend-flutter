@@ -11,23 +11,42 @@ dependencies:
     sdk: flutter
   cupertino_icons: ^1.0.8
 
-  # --- OUR HACKATHON STACK ---
+  # --- CORE HACKATHON STACK ---
   flutter_riverpod: ^2.5.1
   riverpod_annotation: ^2.3.5
   dio: ^5.4.0
+  flutter_secure_storage: ^9.2.2
   google_maps_flutter: ^2.5.3
-  google_mlkit_text_recognition: ^0.11.0
-  image_picker: ^1.0.7
   location: ^5.0.3
+
+  # --- MAP & ROUTING STACK (ADDED FOR PHARMACY NAVIGATOR) ---
+  flutter_map: ^6.1.0 # Added for OpenStreetMap rendering
+  latlong2: ^0.9.0    # Added for coordinate math
+  http: ^1.1.0        # Added for OSRM routing and Overpass API
+  geolocator: ^10.1.0 # Added for high-accuracy distance sorting
+
+  # --- AI / OCR & CAMERA STACK ---
+  google_mlkit_text_recognition: ^0.13.0
+  image_picker: ^1.0.7
+  permission_handler: ^11.3.1
+  google_fonts: ^8.0.2
+  flutter_staggered_animations: ^1.1.1
+  home_widget: ^0.7.0
+  smooth_page_indicator: ^1.2.0+3
+  shared_preferences: ^2.5.5
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_lints: ^3.0.0
-  
+
   # --- GENERATORS FOR RIVERPOD ---
   build_runner: ^2.4.8
   riverpod_generator: ^2.4.0
 
 flutter:
   uses-material-design: true
+
+  # --- ASSETS SECTION (ADDED FOR PHARMACY DATA) ---
+  assets:
+    - lib/features/pharmacy_map/data/pharmacies12345.json
